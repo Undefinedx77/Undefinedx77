@@ -1,7 +1,7 @@
 # Joey Al
 
 Software engineer building practical automation and AI tools for real estate investors, B2B sales teams, creators and local service businesses.
-Every repo ships with tests, CI, a security audit and a review record, and every demo runs in minutes on built-in sample data with no API keys needed.
+Every project here ships with tests, CI, a security audit and a review record, and works out of the box with built-in sample data, no API keys needed.
 
 ## Projects
 
@@ -37,7 +37,3 @@ AI agents write much of the code here, inside a process with gates: phased build
 ## Contact
 
 Questions or project inquiries: JoeyyAl.Dev@gmail.com <!-- scan:allow: dev contact email, supplied by Joey -->
-
-## How this was built
-
-Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.

@@ -1,7 +1,7 @@
 # Joey Al
 
-I build practical automation and AI tools for real estate investors, B2B sales teams, creators and local service businesses.
-Every project here runs on synthetic sample data and ships with its tests, a security audit and a review record.
+Software engineer building practical automation and AI tools for real estate investors, B2B sales teams, creators and local service businesses.
+Every repo ships with tests, CI, a security audit and a review record, and every demo runs in minutes on built-in sample data with no API keys needed.
 
 ## Projects
 

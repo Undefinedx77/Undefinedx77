@@ -1,0 +1,4 @@
+.scan-denylist
+.env
+.env.*
+.DS_Store

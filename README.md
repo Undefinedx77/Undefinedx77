@@ -34,6 +34,10 @@ Every project here runs on synthetic sample data and ships with its tests, a sec
 
 AI agents write much of the code here, inside a process with gates: phased builds, tests that pin the expected results, scanners for secrets and private data on every commit, and a written record of each review. The process, its templates and a case study are in [ai-multi-agent-dev-workflow](https://github.com/Undefinedx77/ai-multi-agent-dev-workflow).
 
+## Contact
+
+Questions or project inquiries: JoeyyAl.Dev@gmail.com <!-- scan:allow: dev contact email, supplied by Joey -->
+
 ## How this was built
 
 Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.

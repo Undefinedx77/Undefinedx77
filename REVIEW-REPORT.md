@@ -30,6 +30,5 @@ The README's "How this was built" line is **pending** until both reviews above a
 ## Open items (Joey)
 
 - **Approve or rewrite the two-line intro.**
-- **Business contact**, if any, for the profile.
 - **Pins** (GitHub web UI only, after the repos are public): `aegis-terminal-operator`, `re-deal-intelligence`, `b2b-lead-scoring-engine`, `ai-multi-agent-dev-workflow`, `n8n-automation-library`, `local-service-site-template`.
 - GitHub shows a profile README only when this repository is public.

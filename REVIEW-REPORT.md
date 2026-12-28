@@ -6,10 +6,12 @@
 |---|---|
 | Self-review during the build (Claude Code) | Done, below |
 | Independent review | Separate Claude session on commit `73f27e2`, 2026-12-27. Findings: 1 (CR-07), fixed (see "Independent review findings"). |
-| Owner review (Joey Al) | Not yet recorded. Joey supplied the intro text and the contact line |
+| Owner review (Joey Al) | Done, 2026-12-27. Joey supplied the intro text and the contact line |
 | Gemini review | Not done (blocked) |
 
 This profile has no "How this was built" line: the review (CR-07) found it duplicated "How I build" and read like a repo footer on a profile page. "How I build" links to the process repository instead.
+
+Owner review: Joey Al, 2026-12-27
 
 ## Phase 5 results
 
